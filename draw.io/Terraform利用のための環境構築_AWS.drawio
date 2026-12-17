@@ -1,0 +1,83 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="A9O19XQsPwi7bfCvFAU5">
+    <mxGraphModel dx="1334" dy="857" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GPYQEn339xMSf_2n5JDz-1" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud_alt;strokeColor=#232F3E;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#232F3E;dashed=0;" value="AWS Cloud" vertex="1">
+          <mxGeometry height="530" width="777" x="25" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-20" edge="1" parent="1" source="GPYQEn339xMSf_2n5JDz-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GPYQEn339xMSf_2n5JDz-11">
+          <mxGeometry relative="1" x="0.0135" as="geometry">
+            <Array as="points">
+              <mxPoint x="692" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-22" connectable="0" parent="GPYQEn339xMSf_2n5JDz-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Terraform利用ユーザー&lt;br&gt;&lt;div&gt;SessionManager&lt;/div&gt;&lt;div&gt;ポートフォワーディング&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;接続&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6885" y="-1" as="geometry">
+            <mxPoint x="-29" y="-31" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-13" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.globe;labelPerimeter=1;" value="外部Internet" vertex="1">
+          <mxGeometry height="40" width="40" x="315" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-15" edge="1" parent="1" source="GPYQEn339xMSf_2n5JDz-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GPYQEn339xMSf_2n5JDz-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-14" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.user;labelPerimeter=1;" value="Terraform&lt;div&gt;利用ユーザー&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="40" x="315" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-17" edge="1" parent="1" source="GPYQEn339xMSf_2n5JDz-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GPYQEn339xMSf_2n5JDz-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-6" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_account;strokeColor=#CD2264;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#CD2264;dashed=0;" value="AWS Account" vertex="1">
+          <mxGeometry height="460" width="717" x="55" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-2" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_region;strokeColor=#00A4A6;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=1;" value="Region(東京リージョン)" vertex="1">
+          <mxGeometry height="390" width="657" x="85" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-4" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#AAB7B8;dashed=0;" value="デフォルト&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(170, 183, 184), rgb(74, 85, 86));&quot;&gt;VPC&lt;/span&gt;" vertex="1">
+          <mxGeometry height="320" width="437" x="115" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-19" edge="1" parent="1" source="GPYQEn339xMSf_2n5JDz-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GPYQEn339xMSf_2n5JDz-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-12" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.systems_manager;labelPerimeter=1;container=0;" value="Systems&lt;div&gt;Manager&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="40" x="582" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-11" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.systems_manager_session_manager;labelPerimeter=1;container=0;" value="Session&lt;div&gt;Manager&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="40" x="672" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-3" parent="1" style="fillColor=none;strokeColor=#147EBA;dashed=1;verticalAlign=top;fontStyle=0;fontColor=#147EBA;whiteSpace=wrap;html=1;align=left;container=0;" value="Availability Zone 1a" vertex="1">
+          <mxGeometry height="230" width="377" x="145" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-5" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=0;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#7AA116;fillColor=#F2F6E8;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" value="Public subnet" vertex="1">
+          <mxGeometry height="150" width="317" x="175" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-8" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.internet_gateway;labelPerimeter=1;container=0;" value="Internet GW" vertex="1">
+          <mxGeometry height="40" width="40" x="315" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-16" edge="1" parent="1" source="GPYQEn339xMSf_2n5JDz-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GPYQEn339xMSf_2n5JDz-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-10" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;labelPerimeter=1;container=0;" value="EC2サーバ&lt;div&gt;(Terraform, code-server)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="40" x="315" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-18" edge="1" parent="1" source="GPYQEn339xMSf_2n5JDz-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GPYQEn339xMSf_2n5JDz-12">
+          <mxGeometry relative="1" x="-0.0146" as="geometry">
+            <Array as="points">
+              <mxPoint x="602" y="190" />
+            </Array>
+            <mxPoint x="392" y="200" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GPYQEn339xMSf_2n5JDz-21" connectable="0" parent="GPYQEn339xMSf_2n5JDz-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="EC2サーバ&lt;div&gt;SystemsManager接続&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6881" y="-3" as="geometry">
+            <mxPoint x="-7" y="17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

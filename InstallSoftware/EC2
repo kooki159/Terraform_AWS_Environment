@@ -1,0 +1,26 @@
+# Terraformインストール
+yum install -y yum-utils shadow-utils
+yum-config-manager --add-repo https://rpm.releases.hashicorp.com/AmazonLinux/hashicorp.repo
+yum install -y terraform
+
+# code-serverのインストールと起動、自動起動設定
+curl -fsSL https://code-server.dev/install.sh | sh
+systemctl enable --now code-server@$USER
+systemctl is-enabled code-server@$USER
+systemctl status code-server@$USER
+
+# code-serverパスワード変更
+vi ~/.config/code-server/config.yaml
+
+---
+
+bind-addr: 127.0.0.1:8080
+auth: password
+password: <任意のパスワード>
+cert: false
+
+---
+
+# code-server再起動
+systemctl restart code-server@$USER
+systemctl status code-server@$USER

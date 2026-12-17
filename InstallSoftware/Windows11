@@ -1,0 +1,16 @@
+# aws cliインストール(実行完了後、PowerShellを開きなおす)
+irm https://awscli.amazonaws.com/v2/install.ps1 | iex
+
+# アクセスキー、シークレットアクセスキー入力
+aws configure
+
+---
+
+AWS Access Key ID [None]: <Terraform利用ユーザー用IAMユーザーのアクセスキー>
+AWS Secret Access Key [None]: <Terraform利用ユーザー用IAMユーザーのシークレットアクセスキー>
+Default region name [None]: ap-northeast-1
+Default output format [None]: json
+
+---
+
+aws sts get-caller-identity
